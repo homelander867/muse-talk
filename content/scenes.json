@@ -1,0 +1,242 @@
+[
+  {
+    "id": "coffee", "title": "同事之间的午休闲聊", "category": "职场沟通", "difficulty": "初级",
+    "description": "从一杯咖啡聊起，在轻松的午休时光里延伸话题。",
+    "person": "林澈", "personality": "随和，熟悉之后爱分享，偶尔有不经意的小幽默。",
+    "relationship": "认识两周的同组同事", "background": "午饭过后，你们在茶水间碰面。林澈想趁下午开会前出门透透气。",
+    "goal": "抓住对方给出的细节，延续一段不费力的闲聊。", "task": "回应感受，再从咖啡、附近的小店或你的午休习惯里选一件继续聊。",
+    "opening": "今天下午还有两个会。我想下楼买杯咖啡，你知道附近哪家好喝吗？", "skills": ["topic", "listen", "natural"]
+  },
+  {
+    "id": "quiet", "title": "和话少的人打开话题", "category": "特殊沟通能力", "difficulty": "中级",
+    "description": "在朋友的展览上遇到一位慢热的新朋友，找一个自然的开场。",
+    "person": "许知", "personality": "慢热，怕被连续追问，遇到喜欢的事会说得具体。",
+    "relationship": "共同朋友刚介绍认识的人", "background": "你们站在摄影展的书架旁，朋友离开去接待其他来宾。",
+    "goal": "给对方一个容易接住的话题，也允许安静。", "task": "尝试从现场的细节开启对话，观察对方的回应，再决定是否继续。",
+    "opening": "嗨。你也是第一次来这里吗？", "skills": ["topic", "adapt", "boundary"]
+  },
+  {
+    "id": "decline", "title": "温和地说不", "category": "朋友与日常社交", "difficulty": "初级",
+    "description": "朋友想约你周末出门，你想好好休息一天。",
+    "person": "周然", "personality": "爽快，聚会的组织者，偶尔会再问一次。",
+    "relationship": "常见面的朋友", "background": "朋友在微信上问你能不能参加周末的聚会。你想把这周末留给自己。",
+    "goal": "清楚表达拒绝，同时维持自然的语气。", "task": "先说明这次的决定。若你真的想改天再约，再补充一个方向。",
+    "opening": "周六要不要一起去打球？附近新开了家馆，我差一个人。", "skills": ["boundary", "natural"]
+  },
+  {
+    "id": "manager-update", "title": "向负责人汇报延期", "category": "职场沟通", "difficulty": "中级",
+    "description": "说明工作进展、遇到的阻塞，以及你需要的支持。",
+    "person": "陈倩", "personality": "直接，很在意时间和风险，希望尽早收到可以行动的信息。",
+    "relationship": "你的项目负责人", "background": "合作方还没交付数据，分析报告会比原计划晚半天，你已经完成可先做的部分。",
+    "goal": "先交代结论与影响，再提出可行安排。", "task": "说清楚已完成部分、预计新的交付时间和需要协调的事项。",
+    "opening": "下午要开项目会，报告能在午饭前发给我吗？", "skills": ["logic", "adapt", "natural"]
+  },
+  {
+    "id": "meeting-dissent", "title": "在会议里提出不同意见", "category": "职场沟通", "difficulty": "高级",
+    "description": "两种方案各有取舍，练习在意见不同时抓住共同目标。",
+    "person": "方诚", "personality": "做事果断，时间紧时倾向选择熟悉的方案，需要具体信息才能调整判断。",
+    "relationship": "和你共同负责交付的同事", "background": "离上线还有一周。方诚准备全量发布，你担心客服来不及准备，希望先做小范围试点。",
+    "goal": "明确表达风险和建议，并邀请对方一起判断。", "task": "提出你担心的具体影响，给出一个能推进的折中方案。",
+    "opening": "我倾向周五直接全量上，试点又要多拖两天。你看还有什么问题？", "skills": ["logic", "listen", "adapt"]
+  },
+  {
+    "id": "interview", "title": "面试时说明自己的贡献", "category": "职场沟通", "difficulty": "中级",
+    "description": "从团队成果中讲清楚自己做了什么。",
+    "person": "何奕", "personality": "耐心，会追问事实和取舍，偏好简洁的例子。",
+    "relationship": "你应聘岗位的面试官", "background": "你刚提到过一个顺利完成的团队项目，面试官想了解你在里面的具体职责。",
+    "goal": "以一个例子说明决定、行动和结果。", "task": "选一个具体片段，用自己的话说清你负责的部分。",
+    "opening": "你刚说这个项目做得挺顺利，其中哪件事是你亲自推动的？", "skills": ["logic", "natural", "adapt"]
+  },
+  {
+    "id": "roommate-new", "title": "和新室友破冰", "category": "校园生活", "difficulty": "初级",
+    "description": "开学第一天，从共同的生活环境找到聊天契机。",
+    "person": "乔汐", "personality": "礼貌好奇，初见时有点拘谨，容易被简单的共同话题带动。",
+    "relationship": "刚认识的新室友", "background": "你们正在宿舍收拾行李，乔汐刚从校门口回来。",
+    "goal": "做到轻松开场，并自然交换一点信息。", "task": "顺着校园或开学生活聊，也分享一件关于自己的小事。",
+    "opening": "我刚才绕了两圈才找到快递点。你已经逛过学校了吗？", "skills": ["topic", "natural"]
+  },
+  {
+    "id": "roommate-light", "title": "和室友商量熄灯", "category": "校园生活", "difficulty": "中级",
+    "description": "晚睡和早起的习惯不同，练习提出具体请求。",
+    "person": "程羽", "personality": "习惯晚睡，能商量，但被指责时容易先辩解。",
+    "relationship": "同住一个学期的室友", "background": "你每天早起上课。最近程羽常在深夜用宿舍顶灯看书。",
+    "goal": "说明影响并提出双方可试行的办法。", "task": "用具体时间和情况说明你的需求，听听对方需要什么。",
+    "opening": "你刚说晚上灯太亮了？我最近在赶论文，台灯有点不够用。", "skills": ["boundary", "listen", "logic"]
+  },
+  {
+    "id": "study-group", "title": "小组合作重新分工", "category": "校园生活", "difficulty": "高级",
+    "description": "组员临时减少投入，协商如何把任务完成。",
+    "person": "宋佳", "personality": "在意公平，压力大时回复很短，愿意继续完成明确的事。",
+    "relationship": "同一个课程项目的组员", "background": "报告后天提交。宋佳原本负责收集材料和写初稿，但有另一门考试需要准备。",
+    "goal": "理解实际约束，再提出清楚的分工。", "task": "确认对方能完成的范围，提出一个谁做什么、几点交付的调整。",
+    "opening": "明天考试，我今晚做不了整份初稿。要不你们先做？", "skills": ["listen", "logic", "adapt"]
+  },
+  {
+    "id": "office-hours", "title": "向老师请教一个问题", "category": "校园生活", "difficulty": "初级",
+    "description": "说清已经试过的方法，以及现在卡在哪一步。",
+    "person": "简老师", "personality": "耐心，遇到模糊问题会先厘清，欣赏学生说出自己的思路。",
+    "relationship": "你的课程老师", "background": "讨论课刚结束。你看过题目例子，还是没弄懂第二步为什么能换一种算法。",
+    "goal": "把一个模糊的疑问改成具体请求。", "task": "描述你理解到哪里，并明确指出想请老师解释的地方。",
+    "opening": "你刚才举手说没跟上，具体是哪一步？", "skills": ["logic", "natural"]
+  },
+  {
+    "id": "new-crush", "title": "和喜欢的人继续聊", "category": "异性交流与恋爱", "difficulty": "初级",
+    "description": "接住对方分享的兴趣，也让对方认识一点真实的你。",
+    "person": "苏遥", "personality": "好奇，喜欢徒步和漫画，被连续发问时会有些不自在。",
+    "relationship": "互有好感但还在了解的朋友", "background": "你们刚在朋友聚会上加了联系方式。苏遥分享了一张徒步时拍的照片。",
+    "goal": "回应有意思的细节，练习有来有往的交流。", "task": "任选一个细节自然回应，也分享一点你自己的体验或偏好。",
+    "opening": "今天终于走完那条山路了，半路还碰到一只一直跟着我的狗。", "skills": ["topic", "humor", "natural"]
+  },
+  {
+    "id": "ask-out", "title": "发出一次轻松的邀请", "category": "异性交流与恋爱", "difficulty": "中级",
+    "description": "提出一个明确的邀约，让对方可以自在地决定。",
+    "person": "顾宁", "personality": "对熟悉的人很热情，形成安排前会先确认自己的时间。",
+    "relationship": "聊过几次、彼此有些熟悉的朋友", "background": "你们都对周末的新展感兴趣。你想邀请顾宁一起看，接受对方不同的安排。",
+    "goal": "让邀请具体清楚，并尊重对方的选择。", "task": "表达你想一起去的意愿，说明时间和活动，给对方留出拒绝或改期的空间。",
+    "opening": "你说的是那个做声音装置的展吗？我也刷到过。", "skills": ["natural", "boundary", "topic"]
+  },
+  {
+    "id": "take-no", "title": "回应对方的婉拒", "category": "异性交流与恋爱", "difficulty": "中级",
+    "description": "当对方没有相同的感受，照顾彼此的边界。",
+    "person": "叶桥", "personality": "直接但有分寸，想把关系说清楚，也担心让你难堪。",
+    "relationship": "认识不久的朋友", "background": "你表达过好感，对方愿意友好相处，并说明对眼下关系的想法。",
+    "goal": "理解拒绝，真实表达自己并尊重决定。", "task": "确认你理解了对方的意思。根据需要表达你的感受或你接下来需要的空间。",
+    "opening": "谢谢你告诉我。我很珍惜和你相处的时间，不过我更想把关系留在朋友的位置。", "skills": ["boundary", "emotion", "natural"]
+  },
+  {
+    "id": "partner-schedule", "title": "和伴侣谈约会安排", "category": "异性交流与恋爱", "difficulty": "高级",
+    "description": "临时改约引起失落，听见感受并商量接下来的安排。",
+    "person": "肖一", "personality": "愿意说感受，在失望时容易把眼前的事和之前的体验联系起来。",
+    "relationship": "交往半年的伴侣", "background": "你又一次因为加班取消约会。对方等了一会儿才收到你的消息。",
+    "goal": "承认影响，表达自身现实限制并协商一个可执行安排。", "task": "先让对方知道你听见了什么，再谈你能做到的改变。",
+    "opening": "最近每次都快出门了你才告诉我计划取消，我有点不知道该怎么安排自己。", "skills": ["emotion", "listen", "adapt"]
+  },
+  {
+    "id": "friend-listen", "title": "朋友向你倾诉", "category": "朋友与日常社交", "difficulty": "初级",
+    "description": "从朋友的话里辨认感受，问问对方希望得到哪种支持。",
+    "person": "夏禾", "personality": "平时开朗，累的时候想有人听她慢慢说。",
+    "relationship": "相识多年的朋友", "background": "朋友忙了好几周，今天发消息说自己的努力似乎没人注意。",
+    "goal": "回应感受，然后确认该倾听还是一起想办法。", "task": "用自然的方式回应你听到的事，并给对方一个选择。",
+    "opening": "忙了这么久，今天开会他们连这件事是谁做的都没提。突然就不想说话了。", "skills": ["emotion", "listen"]
+  },
+  {
+    "id": "old-friend", "title": "和老朋友叙旧", "category": "朋友与日常社交", "difficulty": "初级",
+    "description": "借一点共同回忆开启近况交流。",
+    "person": "殷航", "personality": "健谈，一提共同经历容易放松，希望先聊轻松的事。",
+    "relationship": "两年没联系的老朋友", "background": "你们在书店碰面。上一回见面是在离开老学校的时候。",
+    "goal": "把共同回忆和当下生活接起来。", "task": "回应一段共同记忆，顺势交流你关心的近况。",
+    "opening": "你还记得以前学校旁边那家旧书店吗？这家摆书的样子特别像。", "skills": ["topic", "natural", "humor"]
+  },
+  {
+    "id": "friend-mixup", "title": "跟朋友澄清误会", "category": "朋友与日常社交", "difficulty": "中级",
+    "description": "聊天消息被理解成另一个意思，练习解释原意和感受。",
+    "person": "安霖", "personality": "敏感，遇到误会会先退一步，愿意听清楚真实的意思。",
+    "relationship": "同一个兴趣小组里的朋友", "background": "你对排练计划的建议被理解为不想让安霖参加。对方单独向你确认。",
+    "goal": "承认说法对对方的影响，再澄清实际意图。", "task": "先回应对方的疑虑，再把你当时的想法具体说清楚。",
+    "opening": "你刚才在群里说先按原来的阵容，我是不是不方便参加？", "skills": ["listen", "emotion", "logic"]
+  },
+  {
+    "id": "family-choices", "title": "和父母谈自己的选择", "category": "家庭沟通", "difficulty": "中级",
+    "description": "面对家人的担忧，说清楚你愿意分享的部分和自己的决定。",
+    "person": "妈妈", "personality": "在意稳定，担心时会连续追问，希望知道你考虑过现实问题。",
+    "relationship": "你的母亲", "background": "你想换一份方向不同的工作。你做过预算和准备，还没决定要和家人分享多少细节。",
+    "goal": "听懂她的关切，同时保留自己的决定权。", "task": "回应一项现实担忧，再说明你的决定，以及你希望家人如何支持你。",
+    "opening": "现在的工作挺稳定的，为什么突然想换？以后收入怎么办？", "skills": ["boundary", "listen", "logic"]
+  },
+  {
+    "id": "family-questions", "title": "回应亲戚的私人提问", "category": "家庭沟通", "difficulty": "中级",
+    "description": "饭桌上遇到不想展开的话题，表达边界并自然换话题。",
+    "person": "姨妈", "personality": "热心，习惯用很直接的问题表示关心，被提醒时有时会继续追问。",
+    "relationship": "一年见几次的长辈", "background": "家庭聚餐中，长辈突然问到你想留给自己的私人生活。",
+    "goal": "表达你愿意讨论什么，同时自然转换方向。", "task": "想一句和你平时说话习惯相符的边界表达，再决定是否带到别的话题。",
+    "opening": "最近感情怎么样呀？怎么什么都没听你提起。", "skills": ["boundary", "adapt", "natural"]
+  },
+  {
+    "id": "family-feedback", "title": "面对父母的批评", "category": "家庭沟通", "difficulty": "高级",
+    "description": "把宽泛的批评拉回具体事情，表达你可以接受的沟通方式。",
+    "person": "爸爸", "personality": "急切，受挫时说话容易泛化，看到具体安排后更容易继续对话。",
+    "relationship": "你的父亲", "background": "你忘记提前通知自己会晚回家。父亲等待了很久，开始抱怨你平时的做事方式。",
+    "goal": "承认具体影响，并把讨论拉回可处理的事。", "task": "回应今天的影响，提出今后可以执行的安排，也表达你想如何讨论。",
+    "opening": "每次都这样，家里等了这么久，你怎么总是说一声就忘了？", "skills": ["boundary", "emotion", "adapt"]
+  },
+  {
+    "id": "ask-directions", "title": "向陌生人问路", "category": "陌生人与公共场合", "difficulty": "初级",
+    "description": "简洁提出请求，听完再确认一个关键细节。",
+    "person": "街边行人", "personality": "友善，正赶时间，所以回答比较简短。",
+    "relationship": "偶然遇到的陌生人", "background": "你走到陌生的路口，想去附近的公共图书馆，地图上有两条岔路。",
+    "goal": "提一个具体问题，并确认接下来怎么走。", "task": "礼貌开口，说明目的地。选择一条最重要的信息核对。",
+    "opening": "你好，需要帮忙找什么地方吗？", "skills": ["natural", "listen", "logic"]
+  },
+  {
+    "id": "order-swap", "title": "在点餐时提出需求", "category": "陌生人与公共场合", "difficulty": "初级",
+    "description": "在人多的店里讲清楚自己的饮食需求。",
+    "person": "店员小米", "personality": "客气，忙的时候说话快，需要确认具体的需求。",
+    "relationship": "顾客和店员", "background": "你想买一份套餐，但不能吃花生，需要确认可选的配菜。",
+    "goal": "清楚说明需求，并确认对方听懂了。", "task": "说出不能吃的食材，询问可替代的选项和制作时能否避免接触。",
+    "opening": "你好，招牌饭可以选两个配菜。你看要哪两个？", "skills": ["logic", "boundary"]
+  },
+  {
+    "id": "neighbor-noise", "title": "请邻居调低音量", "category": "陌生人与公共场合", "difficulty": "中级",
+    "description": "在生活摩擦里提出具体请求，给彼此留出协商空间。",
+    "person": "邻居林女士", "personality": "反应直率，习惯从自己的视角考虑，知道具体影响后愿意调整。",
+    "relationship": "平常见面会打招呼的邻居", "background": "晚上十一点多，邻居家播放的音乐影响你休息。你准备去敲门。",
+    "goal": "描述情况和需要，明确希望对方怎么做。", "task": "说明你听到的声音和时间，提出此刻可执行的请求。",
+    "opening": "你好，怎么了？我刚在收拾东西，没听到门铃。", "skills": ["boundary", "logic", "adapt"]
+  },
+  {
+    "id": "refund-request", "title": "商量商品的售后处理", "category": "陌生人与公共场合", "difficulty": "高级",
+    "description": "遇到分歧时，按顺序描述问题和希望的解决办法。",
+    "person": "柜台主管袁川", "personality": "讲流程，忙时容易先复述规定，愿意核对证据。",
+    "relationship": "顾客和商家负责人", "background": "你购买的台灯在首次插电时就无法使用，带着小票回店。",
+    "goal": "提供事实和期望，必要时协商替代方案。", "task": "说明购买时间、现象和凭证，提出希望的处理方式并问下一步。",
+    "opening": "这个盒子已经拆了，我们一般只换不退。你带着购买凭证了吗？", "skills": ["logic", "boundary", "adapt"]
+  },
+  {
+    "id": "criticism", "title": "面对突如其来的批评", "category": "高情商与复杂沟通", "difficulty": "高级",
+    "description": "在难听的反馈里找到可以核对的部分，保留自己的表达空间。",
+    "person": "邵逸", "personality": "直率，赶时间时语气生硬，有具体问题可说时愿意回到事情上。",
+    "relationship": "一起做项目的同事", "background": "你刚分享了项目方案。邵逸当着另一个同事的面，表达了很直接的不满。",
+    "goal": "厘清批评涉及的问题，并能平静地回应语气。", "task": "核对至少一个具体事实，再表达你接下来愿意怎样讨论。",
+    "opening": "这个方案你真的认真看过吗？我现在根本不知道怎么用。", "skills": ["adapt", "boundary", "logic"]
+  },
+  {
+    "id": "apology", "title": "为一次迟到道歉", "category": "高情商与复杂沟通", "difficulty": "中级",
+    "description": "承认给对方造成的影响，谈一个可行的修复。",
+    "person": "严芝", "personality": "在意约定，能接受不可控的变化，尤其想知道以后能不能更早收到消息。",
+    "relationship": "一起做志愿活动的朋友", "background": "你迟到二十五分钟，搭档因等你无法按时开始活动。",
+    "goal": "用明确的道歉和实际行动修复约定。", "task": "交代你听到的影响，表达歉意，再提出一个你能做到的修复方案。",
+    "opening": "你终于来了。我因为等你把签到推迟了，后面的活动也得往后排。", "skills": ["emotion", "logic", "adapt"]
+  },
+  {
+    "id": "upset-person", "title": "回应情绪激动的人", "category": "高情商与复杂沟通", "difficulty": "高级",
+    "description": "在对方着急时稳住节奏，核对问题并提出可以做到的事。",
+    "person": "徐舟", "personality": "急躁，重复受挫时会提高声音，需要听到明确的下一步才会慢下来。",
+    "relationship": "和你共同安排社区活动的志愿者", "background": "签到信息重复发错了。徐舟刚接了好几通询问电话，你能协助检查一份名单。",
+    "goal": "回应压力，确认优先问题和可以接手的范围。", "task": "听懂对方最着急的事，提出一个现在就能做的动作。",
+    "opening": "又有人跑错地方了！这信息到底是谁发的？我手机刚刚一刻都没停。", "skills": ["emotion", "listen", "adapt"]
+  },
+  {
+    "id": "cold-room", "title": "三个人聊天突然冷场", "category": "特殊沟通能力", "difficulty": "中级",
+    "description": "从共通的细节引出一个轻松话题。",
+    "person": "邹晴", "personality": "会照顾气氛，累的时候不太想带头，一般愿意聊共同体验。",
+    "relationship": "你们在聚会上刚认识", "background": "多人聚会里，上一段话题已经结束。你和两个新朋友刚拿到桌上的点心。",
+    "goal": "给大家一个容易接的话题，也能自然处理停顿。", "task": "任选一个眼前的共同细节，分享一句或邀请两个人都能加入。",
+    "opening": "刚才聊的那部电影我没看过……这份点心是谁做的呀？", "skills": ["adapt", "topic", "humor"]
+  },
+  {
+    "id": "wrap-up", "title": "自然地结束聊天", "category": "特殊沟通能力", "difficulty": "初级",
+    "description": "当你需要离开时，回应前文并清楚地说再见。",
+    "person": "魏楠", "personality": "健谈，提到喜欢的事容易讲很久，不太留意别人看时间。",
+    "relationship": "认识一段时间的朋友", "background": "魏楠开始聊旅行见闻，距离你的下一班车只有八分钟。",
+    "goal": "表达你即将离开，也回应刚才的交流。", "task": "简短回应刚聊的内容，明确说明你要结束对话。",
+    "opening": "说到好吃的，我旅行时还发现了一条晚上才开的小吃街。你听我说……", "skills": ["boundary", "listen", "natural"]
+  },
+  {
+    "id": "unexpected-plan", "title": "临时变动时提出替代安排", "category": "特殊沟通能力", "difficulty": "中级",
+    "description": "计划突然受阻，回应在场的人并推动下一步。",
+    "person": "董亦", "personality": "喜欢先计划好路线，遇到临时变化会有点泄气。",
+    "relationship": "今天和你一起出门的朋友", "background": "你们到了郊外公园，发现当天因为大风关闭了步道。附近还有室内展厅和公交站。",
+    "goal": "确认新情况和大家的需求，提一个可执行的选项。", "task": "回应对方的感受，再提出一个兼顾时间和地点的下一步。",
+    "opening": "都坐了一个小时的车了。步道今天不开，我们现在去哪儿？", "skills": ["adapt", "emotion", "logic"]
+  }
+]
